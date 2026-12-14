@@ -1,0 +1,2 @@
+# Files
+ManageProduct.imgupload(): fileUploadImage.HasFile, fnm = ../PUImages/ + original filename, SaveAs(Server.MapPath(fnm)). No explicit extension/size check in method. Upload precedes category validation; update does not store new image. btnReport_Click writes ~/Reports/ProductsReport.xml with schema, loads ProductsReport.rpt, exports ~/Reports/ProductsReport.pdf and transmits with attachment header. Checkout.generateCrystalReport(int orderId) exports Order_[id]_Bill via ExportToHttpResponse, then closes/disposes report. No file deletion verified.

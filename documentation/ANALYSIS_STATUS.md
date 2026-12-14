@@ -1,30 +1,30 @@
 # Analysis status
-Source commit: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
+Original source commit: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
 
-Original tracked files: 366; inspected at backend or structural level: 25; remaining: 341. Inventory complete. Runtime, physical schema and binary report internals unverified.
+77/366 original paths inspected at source or structural level (including hash-identical assets). Markup, vendor libraries and large CSS files structurally reviewed, not line-by-line audited. Runtime and binary report internals unverified.
 
 - [ ] `.gitattributes`
 - [ ] `.gitignore`
-- [ ] `Admin/Admin.Master`
+- [x] `Admin/Admin.Master`
 - [x] `Admin/Admin.Master.cs`
-- [ ] `Admin/Admin.Master.designer.cs`
-- [ ] `Admin/AdminDashboard.aspx`
+- [x] `Admin/Admin.Master.designer.cs`
+- [x] `Admin/AdminDashboard.aspx`
 - [x] `Admin/AdminDashboard.aspx.cs`
-- [ ] `Admin/AdminDashboard.aspx.designer.cs`
-- [ ] `Admin/ManageCustomers.aspx`
+- [x] `Admin/AdminDashboard.aspx.designer.cs`
+- [x] `Admin/ManageCustomers.aspx`
 - [x] `Admin/ManageCustomers.aspx.cs`
-- [ ] `Admin/ManageCustomers.aspx.designer.cs`
-- [ ] `Admin/ManageOrders.aspx`
+- [x] `Admin/ManageCustomers.aspx.designer.cs`
+- [x] `Admin/ManageOrders.aspx`
 - [x] `Admin/ManageOrders.aspx.cs`
-- [ ] `Admin/ManageOrders.aspx.designer.cs`
-- [ ] `Admin/ManageProducts.aspx`
+- [x] `Admin/ManageOrders.aspx.designer.cs`
+- [x] `Admin/ManageProducts.aspx`
 - [x] `Admin/ManageProducts.aspx.cs`
-- [ ] `Admin/ManageProducts.aspx.designer.cs`
-- [ ] `Admin/admin.css`
-- [ ] `Admin/adminlogin.aspx`
+- [x] `Admin/ManageProducts.aspx.designer.cs`
+- [x] `Admin/admin.css`
+- [x] `Admin/adminlogin.aspx`
 - [x] `Admin/adminlogin.aspx.cs`
-- [ ] `Admin/adminlogin.aspx.designer.cs`
-- [ ] `Admin/adminloginform.css`
+- [x] `Admin/adminlogin.aspx.designer.cs`
+- [x] `Admin/adminloginform.css`
 - [x] `FoodMart_Pro.csproj`
 - [ ] `FoodMart_Pro.sln`
 - [ ] `PUImages/AashirvaadWholeWheatAtta.png`
@@ -61,34 +61,34 @@ Original tracked files: 366; inspected at backend or structural level: 25; remai
 - [ ] `Screenshot/Manageproduct.png`
 - [ ] `Screenshot/UserSignup.png`
 - [ ] `Screenshot/Userlogin.png`
-- [ ] `User/About.aspx`
+- [x] `User/About.aspx`
 - [x] `User/About.aspx.cs`
-- [ ] `User/About.aspx.designer.cs`
-- [ ] `User/Cart.aspx`
+- [x] `User/About.aspx.designer.cs`
+- [x] `User/Cart.aspx`
 - [x] `User/Cart.aspx.cs`
-- [ ] `User/Cart.aspx.designer.cs`
-- [ ] `User/Checkout.aspx`
+- [x] `User/Cart.aspx.designer.cs`
+- [x] `User/Checkout.aspx`
 - [x] `User/Checkout.aspx.cs`
-- [ ] `User/Checkout.aspx.designer.cs`
-- [ ] `User/Contact.aspx`
+- [x] `User/Checkout.aspx.designer.cs`
+- [x] `User/Contact.aspx`
 - [x] `User/Contact.aspx.cs`
-- [ ] `User/Contact.aspx.designer.cs`
-- [ ] `User/DisplayProduct.aspx`
+- [x] `User/Contact.aspx.designer.cs`
+- [x] `User/DisplayProduct.aspx`
 - [x] `User/DisplayProduct.aspx.cs`
-- [ ] `User/DisplayProduct.aspx.designer.cs`
-- [ ] `User/ProductDetails.aspx`
+- [x] `User/DisplayProduct.aspx.designer.cs`
+- [x] `User/ProductDetails.aspx`
 - [x] `User/ProductDetails.aspx.cs`
-- [ ] `User/ProductDetails.aspx.designer.cs`
-- [ ] `User/Signup.aspx`
+- [x] `User/ProductDetails.aspx.designer.cs`
+- [x] `User/Signup.aspx`
 - [x] `User/Signup.aspx.cs`
-- [ ] `User/Signup.aspx.designer.cs`
-- [ ] `User/User.Master`
+- [x] `User/Signup.aspx.designer.cs`
+- [x] `User/User.Master`
 - [x] `User/User.Master.cs`
-- [ ] `User/User.Master.designer.cs`
+- [x] `User/User.Master.designer.cs`
 - [ ] `User/css/ajax-loader.gif`
-- [ ] `User/css/normalize.css`
-- [ ] `User/css/productdetails.css`
-- [ ] `User/css/vendor.css`
+- [x] `User/css/normalize.css`
+- [x] `User/css/productdetails.css`
+- [x] `User/css/vendor.css`
 - [ ] `User/images/AashirvaadWholeWheatAtta.png`
 - [ ] `User/images/AashirvaadWholeWheatAtta1.png`
 - [ ] `User/images/AashirvaadWholeWheatAtta2.png`
@@ -215,25 +215,25 @@ Original tracked files: 366; inspected at backend or structural level: 25; remai
 - [ ] `User/images/thumb-tomatoes.png`
 - [ ] `User/images/thumb-tomatoketchup.png`
 - [ ] `User/images/thumb-tuna.jpg`
-- [ ] `User/index.aspx`
+- [x] `User/index.aspx`
 - [x] `User/index.aspx.cs`
-- [ ] `User/index.aspx.designer.cs`
-- [ ] `User/js/jquery-1.11.0.min.js`
-- [ ] `User/js/modernizr.js`
-- [ ] `User/js/plugins.js`
-- [ ] `User/js/productdetails.js`
-- [ ] `User/js/script.js`
-- [ ] `User/login.aspx`
+- [x] `User/index.aspx.designer.cs`
+- [x] `User/js/jquery-1.11.0.min.js`
+- [x] `User/js/modernizr.js`
+- [x] `User/js/plugins.js`
+- [x] `User/js/productdetails.js`
+- [x] `User/js/script.js`
+- [x] `User/login.aspx`
 - [x] `User/login.aspx.cs`
-- [ ] `User/login.aspx.designer.cs`
-- [ ] `User/style.css`
+- [x] `User/login.aspx.designer.cs`
+- [x] `User/style.css`
 - [x] `Web.Debug.config`
 - [x] `Web.Release.config`
 - [x] `Web.config`
 - [ ] `css/ajax-loader.gif`
-- [ ] `css/normalize.css`
-- [ ] `css/productdetails.css`
-- [ ] `css/vendor.css`
+- [x] `css/normalize.css`
+- [x] `css/productdetails.css`
+- [x] `css/vendor.css`
 - [ ] `images/AashirvaadWholeWheatAtta.png`
 - [ ] `images/AashirvaadWholeWheatAtta1.png`
 - [ ] `images/AashirvaadWholeWheatAtta2.png`
@@ -362,10 +362,10 @@ Original tracked files: 366; inspected at backend or structural level: 25; remai
 - [ ] `images/thumb-tomatoes.png`
 - [ ] `images/thumb-tomatoketchup.png`
 - [ ] `images/thumb-tuna.jpg`
-- [ ] `js/jquery-1.11.0.min.js`
-- [ ] `js/modernizr.js`
-- [ ] `js/plugins.js`
-- [ ] `js/productdetails.js`
-- [ ] `js/script.js`
+- [x] `js/jquery-1.11.0.min.js`
+- [x] `js/modernizr.js`
+- [x] `js/plugins.js`
+- [x] `js/productdetails.js`
+- [x] `js/script.js`
 - [x] `packages.config`
-- [ ] `style.css`
+- [x] `style.css`

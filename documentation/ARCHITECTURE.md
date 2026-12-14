@@ -1,0 +1,2 @@
+# Architecture
+ASP.NET Web Forms (.NET Framework 4.7.2). ASPX/master markup -> generated designer partial class + code-behind -> ADO.NET -> SQL Server. Admin and User master pages; authentication in individual pages. No separate handwritten data-access layer identified. Reports use Crystal Reports DataSet/DataTable binding. Frontend uses jQuery, Swiper, Chocolat, Jarallax. Admin master placeholders head, ContentPlaceHolder1/2; User master additionally ContentPlaceHolder3.

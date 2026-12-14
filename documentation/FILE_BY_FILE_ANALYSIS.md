@@ -1,0 +1,82 @@
+# File-by-file index
+Original source: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
+
+- `Admin/Admin.Master` — markup/control and event structure; blob 8d171581478c1cdc924e71d913a06c4034cfbbb6
+- `Admin/Admin.Master.cs` — backend or project definition; blob 4e3574f3668fb5e8f68b2337da3e6b91065a2d70
+- `Admin/Admin.Master.designer.cs` — generated control declarations; blob 147a9aee9e5e74c7932fdde9de4be3de3e30445f
+- `Admin/AdminDashboard.aspx` — markup/control and event structure; blob c4b0ad5f4f25c4c135b1debe5a37d9c6f81cbfda
+- `Admin/AdminDashboard.aspx.cs` — backend or project definition; blob b19c244ce666a4fe90afe6a228faaa9944efa0bc
+- `Admin/AdminDashboard.aspx.designer.cs` — generated control declarations; blob 88002258338cfc33d2670da5fb5d0c8a7aea3545
+- `Admin/ManageCustomers.aspx` — markup/control and event structure; blob e3dab2a45506be6f174b1e242dcbd1ab6beeaad4
+- `Admin/ManageCustomers.aspx.cs` — backend or project definition; blob 43a168a34fd728146ccf01e5a75640dc1d3ae955
+- `Admin/ManageCustomers.aspx.designer.cs` — generated control declarations; blob b7b4bf868fb2eb2e7e0e43d4fb3b89492b65ccd6
+- `Admin/ManageOrders.aspx` — markup/control and event structure; blob f769c93c0de5c9becb412832a069aa5ae0e01a42
+- `Admin/ManageOrders.aspx.cs` — backend or project definition; blob 48b5f863b44c6ae76a7aa1069760f58267be51a8
+- `Admin/ManageOrders.aspx.designer.cs` — generated control declarations; blob afb240484ed14f90cd84964622b7954a28261243
+- `Admin/ManageProducts.aspx` — markup/control and event structure; blob 7d584b9014f5247b16b4395e8bc4f3774e9785fd
+- `Admin/ManageProducts.aspx.cs` — backend or project definition; blob c96186e55508a01993f6dba10f42f5f788985fac
+- `Admin/ManageProducts.aspx.designer.cs` — generated control declarations; blob 85207ab6df64f579a19fcbb05049d9ac8b3da0ac
+- `Admin/admin.css` — stylesheet; blob d2a6e11ac42be526cd30336fe929a5c89b8c7df9
+- `Admin/adminlogin.aspx` — markup/control and event structure; blob 2d6583cd8ae375e12404f767f74348a7217e535e
+- `Admin/adminlogin.aspx.cs` — backend or project definition; blob c01215676a144c82df40d2b9db81513ed3abb0be
+- `Admin/adminlogin.aspx.designer.cs` — generated control declarations; blob ca40652083f11449f541997b127a2e49ebbe7dff
+- `Admin/adminloginform.css` — stylesheet; blob 7ca4d5c53c269e9cdc85f378c31138b784d320a3
+- `FoodMart_Pro.csproj` — backend or project definition; blob f08327f330b0972b32e64a5d4384d13d281d2e67
+- `Reports/OrderData.xml` — report schema; blob d2979638324503cec78bca476ed5e4b5c566160a
+- `Reports/OrderReport.cs` — generated report wrapper; blob 0309d73ba58af3a84542d33d2f6e4a3c3e32b0b5
+- `Reports/ProductsReport.cs` — generated report wrapper; blob 40acf1dc2be99f1a888d1b6e1edf7eda1db4d945
+- `Reports/ProductsReport.xml` — report schema; blob 84abb188bdd26034dbd1c5b18d0257b670eb1794
+- `User/About.aspx` — markup/control and event structure; blob 96a885b05bf8a250364963234fa1f2762a266586
+- `User/About.aspx.cs` — backend or project definition; blob 6981895ac0bc8987e9c79cab93264c7adb0a8449
+- `User/About.aspx.designer.cs` — generated control declarations; blob 4012141d24fb85f7150a4d90a226ecf585d2e860
+- `User/Cart.aspx` — markup/control and event structure; blob 76437b7976f63a7ea64f5b771fb89e9ae991a0d7
+- `User/Cart.aspx.cs` — backend or project definition; blob 95264edc08bfb26c87bfa64f8dd595b257eb0e3f
+- `User/Cart.aspx.designer.cs` — generated control declarations; blob 7ca4a8b23ea86c3bef3c55a20bbec36967cf1ae2
+- `User/Checkout.aspx` — markup/control and event structure; blob 2261850e3259636c943de76bedddb3b5f3ee6f95
+- `User/Checkout.aspx.cs` — backend or project definition; blob f680b75a4db9e1c76a1d25c5977f1a686e48b7a8
+- `User/Checkout.aspx.designer.cs` — generated control declarations; blob ba6e22e17af087654d00b22c288fda4ba388b5f0
+- `User/Contact.aspx` — markup/control and event structure; blob 6a2a8e0fa4ed3b75ddd78834ce25a8e14d736b6c
+- `User/Contact.aspx.cs` — backend or project definition; blob e756804932f41088bb78ad2738d5adbf12aa5327
+- `User/Contact.aspx.designer.cs` — generated control declarations; blob fcfcc7de2e283a2117f9a6c3a96e37c2ba410b56
+- `User/DisplayProduct.aspx` — markup/control and event structure; blob b524dd4a1d5c589c47da6baa398ced68c76d4c6e
+- `User/DisplayProduct.aspx.cs` — backend or project definition; blob 0e327f594c7d555f01bdcdcc5c69ab51065fc0f2
+- `User/DisplayProduct.aspx.designer.cs` — generated control declarations; blob 85542e90c8954a56c2fcec965accc05c7804b400
+- `User/ProductDetails.aspx` — markup/control and event structure; blob a8fa95b371ff2254a4f347d3873a4eb2a12f5cc4
+- `User/ProductDetails.aspx.cs` — backend or project definition; blob 6fbb21e982876b039faf43274251eb479232a8bd
+- `User/ProductDetails.aspx.designer.cs` — generated control declarations; blob edf737c986a26b3315d62b01b2ba196428ee9ef9
+- `User/Signup.aspx` — markup/control and event structure; blob cbb7deb3112e7bbbdf8577bdf48ed4c351984bfb
+- `User/Signup.aspx.cs` — backend or project definition; blob b44c7d5a2796e4c702fc0fc72d26ffe1670151aa
+- `User/Signup.aspx.designer.cs` — generated control declarations; blob f6fb77abc95e865a2ae4b62145d8e0730d1cea3f
+- `User/User.Master` — markup/control and event structure; blob c40b7002fead2347d5eff2544f64c06cf4b27b87
+- `User/User.Master.cs` — backend or project definition; blob 209d91b83c17bd5c512c09b596c8588bd89ea779
+- `User/User.Master.designer.cs` — generated control declarations; blob f03e4cf328a052f862fc8706dff053870031488f
+- `User/css/normalize.css` — stylesheet; blob 470bdd7ac6db843e55faa92bbd5ce81d981d7ade
+- `User/css/productdetails.css` — stylesheet; blob 262e18fe9b8ca904ba4b48305ab65108c49afafe
+- `User/css/vendor.css` — stylesheet; blob 2b5f56b9c60300d952cc70235f31bf3e95801042
+- `User/index.aspx` — markup/control and event structure; blob bfd3b025281e8e11909fbc7f7558f47fd2db4da0
+- `User/index.aspx.cs` — backend or project definition; blob ac73d257da32a0b779a8dd1672344f5a08ff3322
+- `User/index.aspx.designer.cs` — generated control declarations; blob 664da5ff459b134ed85e3cd6cb1156e837411984
+- `User/js/jquery-1.11.0.min.js` — frontend script or vendor library; blob 046e93aa15e754747f529679e8c1567377f1bd6d
+- `User/js/modernizr.js` — frontend script or vendor library; blob f65d47974786ee51c258f680bd9be621629244f5
+- `User/js/plugins.js` — frontend script or vendor library; blob 80ce78157e4c566f40408a40c095c1c4465cbd5c
+- `User/js/productdetails.js` — frontend script or vendor library; blob a6af4f95fc65193a6bbf3d60b409489fdb86727f
+- `User/js/script.js` — frontend script or vendor library; blob 7bebee8478470b6c5a636f6c057e040a4075f378
+- `User/login.aspx` — markup/control and event structure; blob ae4f7eb35234d35016a489819fc2997726c44435
+- `User/login.aspx.cs` — backend or project definition; blob ff7ae7d879055f391790d1934878f0a9347bb30a
+- `User/login.aspx.designer.cs` — generated control declarations; blob d630980cf86030d292aefd583f224013849226c0
+- `User/style.css` — stylesheet; blob eb5ccee347113391a77be62ba84a51536f6ae8c7
+- `Web.Debug.config` — configuration structure; blob fae9cfefa971636038d95909bb4fd0715b672af7
+- `Web.Release.config` — configuration structure; blob da6e960b8d1e55c546e22c9868460f3b2c2027a0
+- `Web.config` — configuration structure; blob 818d8545c897d698e3305566363bb22d905f4229
+- `css/normalize.css` — stylesheet; blob 470bdd7ac6db843e55faa92bbd5ce81d981d7ade
+- `css/productdetails.css` — stylesheet; blob 262e18fe9b8ca904ba4b48305ab65108c49afafe
+- `css/vendor.css` — stylesheet; blob 2b5f56b9c60300d952cc70235f31bf3e95801042
+- `js/jquery-1.11.0.min.js` — frontend script or vendor library; blob 046e93aa15e754747f529679e8c1567377f1bd6d
+- `js/modernizr.js` — frontend script or vendor library; blob f65d47974786ee51c258f680bd9be621629244f5
+- `js/plugins.js` — frontend script or vendor library; blob 80ce78157e4c566f40408a40c095c1c4465cbd5c
+- `js/productdetails.js` — frontend script or vendor library; blob a6af4f95fc65193a6bbf3d60b409489fdb86727f
+- `js/script.js` — frontend script or vendor library; blob 88a190e909c58c89be42818f9a0cb5dff3f4dbcd
+- `packages.config` — configuration structure; blob 3299dfcf073f0ac0aa09061f088f90cf29ee6be5
+- `style.css` — stylesheet; blob 6ae2871eba65114890e9856365dd02bbccaee76f
+
+See BUSINESS_LOGIC.md and USER_DEFINED_METHODS.md for behavior. This is an index, not exhaustive line-by-line analysis.
