@@ -1,0 +1,2 @@
+# Reports
+ManageProducts.btnReport_Click writes ProductsReport.xml with schema, binds Products_tbl, exports fixed PDF to disk and transmits. Checkout.generateCrystalReport(int orderId) fills Order_tbl and OrderItems_tbl, binds DataSet and exports via ExportToHttpResponse. Wrappers expose Section1–5 and default caching. OrderData.xml: IDs and quantity int, date dateTime, amounts decimal, other fields string. ProductsReport.xml: ProductID int, other fields including Price string; 17 records. Binary internals unverified.

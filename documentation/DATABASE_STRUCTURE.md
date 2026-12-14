@@ -1,0 +1,2 @@
+# SQL references
+Admin_tbl(Username, Password); User_tbl(Id, FullName, Email, PNumber, Password); Categories(CategoryID, CategoryName); Products_tbl(ProductID, ProductName, Weight, Price, About, CategoryID, CategoryName, ProductImage); Cart_tbl(Id, User_id, Product_id, Product_name, Product_price, Product_quantity, Product_image); Order_tbl(Order_Id, User_Id, Order_Date, Total_Amount, Order_Status, Shipping_Address, Payment_Method); OrderItems_tbl(Id, Order_Id, Product_Name, Product_Price, Product_Quantity, Product_Image). Physical constraints unknown.
