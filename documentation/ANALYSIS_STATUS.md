@@ -1,10 +1,8 @@
-# Analysis status
-Original source commit: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
+# Coverage
+Original commit 26857bbf6b6626fbdc98ba2918aa0056509ff2d9. 82/366 source or structural inspections; 3 additional report binaries inspected for metadata only (85/366 including metadata). 281 image paths inventoried and classified, not visually inspected. Inventory 366/366. No runtime or live DB verification.
 
-77/366 original paths inspected at source or structural level (including hash-identical assets). Markup, vendor libraries and large CSS files structurally reviewed, not line-by-line audited. Runtime and binary report internals unverified.
-
-- [ ] `.gitattributes`
-- [ ] `.gitignore`
+- [x] `.gitattributes`
+- [x] `.gitignore`
 - [x] `Admin/Admin.Master`
 - [x] `Admin/Admin.Master.cs`
 - [x] `Admin/Admin.Master.designer.cs`
@@ -26,41 +24,41 @@ Original source commit: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
 - [x] `Admin/adminlogin.aspx.designer.cs`
 - [x] `Admin/adminloginform.css`
 - [x] `FoodMart_Pro.csproj`
-- [ ] `FoodMart_Pro.sln`
-- [ ] `PUImages/AashirvaadWholeWheatAtta.png`
-- [ ] `PUImages/BabyCarrots2.png`
-- [ ] `PUImages/CherryTomatoes.png`
-- [ ] `PUImages/Fortune`SunflowerOil.jfif`
-- [ ] `PUImages/FreshBroccoli.png`
-- [ ] `PUImages/FreshBroccoli2.png`
-- [ ] `PUImages/FreshCabbage.png`
-- [ ] `PUImages/KissanMixedfruitJam.png`
-- [ ] `PUImages/Maggi2MinuteNoodles.png`
-- [ ] `PUImages/NestleEverydayDairyWhitener.jpg`
-- [ ] `PUImages/Potatoes.png`
-- [ ] `PUImages/RedOnions.png`
-- [ ] `PUImages/TataSaltIodized.jfif`
-- [ ] `PUImages/banana2.png`
-- [ ] `PUImages/heinz-ketchup.png`
-- [ ] `PUImages/thumb-bananas.png`
-- [ ] `PUImages/thumb-biscuits.png`
-- [ ] `PUImages/thumb-milk.png`
-- [ ] `PUImages/thumb-tomatoketchup.png`
-- [ ] `Properties/AssemblyInfo.cs`
-- [ ] `README.md`
+- [x] `FoodMart_Pro.sln`
+- [ ] `PUImages/AashirvaadWholeWheatAtta.png` — inventory only
+- [ ] `PUImages/BabyCarrots2.png` — inventory only
+- [ ] `PUImages/CherryTomatoes.png` — inventory only
+- [ ] `PUImages/Fortune`SunflowerOil.jfif` — inventory only
+- [ ] `PUImages/FreshBroccoli.png` — inventory only
+- [ ] `PUImages/FreshBroccoli2.png` — inventory only
+- [ ] `PUImages/FreshCabbage.png` — inventory only
+- [ ] `PUImages/KissanMixedfruitJam.png` — inventory only
+- [ ] `PUImages/Maggi2MinuteNoodles.png` — inventory only
+- [ ] `PUImages/NestleEverydayDairyWhitener.jpg` — inventory only
+- [ ] `PUImages/Potatoes.png` — inventory only
+- [ ] `PUImages/RedOnions.png` — inventory only
+- [ ] `PUImages/TataSaltIodized.jfif` — inventory only
+- [ ] `PUImages/banana2.png` — inventory only
+- [ ] `PUImages/heinz-ketchup.png` — inventory only
+- [ ] `PUImages/thumb-bananas.png` — inventory only
+- [ ] `PUImages/thumb-biscuits.png` — inventory only
+- [ ] `PUImages/thumb-milk.png` — inventory only
+- [ ] `PUImages/thumb-tomatoketchup.png` — inventory only
+- [x] `Properties/AssemblyInfo.cs`
+- [x] `README.md`
 - [x] `Reports/OrderData.xml`
 - [x] `Reports/OrderReport.cs`
-- [ ] `Reports/OrderReport.rpt`
+- [x] `Reports/OrderReport.rpt` — binary metadata only
 - [x] `Reports/ProductsReport.cs`
-- [ ] `Reports/ProductsReport.pdf`
-- [ ] `Reports/ProductsReport.rpt`
+- [x] `Reports/ProductsReport.pdf` — binary metadata only
+- [x] `Reports/ProductsReport.rpt` — binary metadata only
 - [x] `Reports/ProductsReport.xml`
-- [ ] `Screenshot/Adminlogin.png`
-- [ ] `Screenshot/Dashboard.png`
-- [ ] `Screenshot/Home.png`
-- [ ] `Screenshot/Manageproduct.png`
-- [ ] `Screenshot/UserSignup.png`
-- [ ] `Screenshot/Userlogin.png`
+- [ ] `Screenshot/Adminlogin.png` — inventory only
+- [ ] `Screenshot/Dashboard.png` — inventory only
+- [ ] `Screenshot/Home.png` — inventory only
+- [ ] `Screenshot/Manageproduct.png` — inventory only
+- [ ] `Screenshot/UserSignup.png` — inventory only
+- [ ] `Screenshot/Userlogin.png` — inventory only
 - [x] `User/About.aspx`
 - [x] `User/About.aspx.cs`
 - [x] `User/About.aspx.designer.cs`
@@ -85,136 +83,136 @@ Original source commit: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
 - [x] `User/User.Master`
 - [x] `User/User.Master.cs`
 - [x] `User/User.Master.designer.cs`
-- [ ] `User/css/ajax-loader.gif`
+- [ ] `User/css/ajax-loader.gif` — inventory only
 - [x] `User/css/normalize.css`
 - [x] `User/css/productdetails.css`
 - [x] `User/css/vendor.css`
-- [ ] `User/images/AashirvaadWholeWheatAtta.png`
-- [ ] `User/images/AashirvaadWholeWheatAtta1.png`
-- [ ] `User/images/AashirvaadWholeWheatAtta2.png`
-- [ ] `User/images/AashirvaadWholeWheatAtta3.png`
-- [ ] `User/images/BabyCarrots.png`
-- [ ] `User/images/BabyCarrots1.png`
-- [ ] `User/images/BabyCarrots2.png`
-- [ ] `User/images/BabyCarrots3.png`
-- [ ] `User/images/CherryTomatoes.png`
-- [ ] `User/images/CherryTomatoes1.png`
-- [ ] `User/images/CherryTomatoes2.png`
-- [ ] `User/images/CherryTomatoes3.png`
-- [ ] `User/images/CrunchyCookies.png`
-- [ ] `User/images/CrunchyCookies1.png`
-- [ ] `User/images/CrunchyCookiesd.png`
-- [ ] `User/images/Fortune`SunflowerOil.jfif`
-- [ ] `User/images/Fortune`SunflowerOil1.png`
-- [ ] `User/images/Fortune`SunflowerOil2.png`
-- [ ] `User/images/Fortune`SunflowerOil3.png`
-- [ ] `User/images/FreshBroccoli.png`
-- [ ] `User/images/FreshBroccoli1.png`
-- [ ] `User/images/FreshBroccoli2.png`
-- [ ] `User/images/FreshBroccoli3.png`
-- [ ] `User/images/FreshCabbage.png`
-- [ ] `User/images/FreshCabbage1.png`
-- [ ] `User/images/FreshCabbage2.png`
-- [ ] `User/images/FreshCabbage3.png`
-- [ ] `User/images/KissanMixedfruitJam.png`
-- [ ] `User/images/KissanMixedfruitJam1.png`
-- [ ] `User/images/KissanMixedfruitJam2.png`
-- [ ] `User/images/KissanMixedfruitJam3.png`
-- [ ] `User/images/Maggi2MinuteNoodles.png`
-- [ ] `User/images/NestleEverydayDairyWhitener.jpg`
-- [ ] `User/images/NestleEverydayDairyWhitener1.jpg`
-- [ ] `User/images/NestleEverydayDairyWhitener2.png`
-- [ ] `User/images/NestleEverydayDairyWhitenerd.png`
-- [ ] `User/images/Potatoes.png`
-- [ ] `User/images/Potatoes1.png`
-- [ ] `User/images/Potatoes2.png`
-- [ ] `User/images/Potatoes3.png`
-- [ ] `User/images/RedOnions.png`
-- [ ] `User/images/RedOnions1.png`
-- [ ] `User/images/RedOnions2.png`
-- [ ] `User/images/RedOnions3.png`
-- [ ] `User/images/TataSaltIodized.jfif`
-- [ ] `User/images/about-banner.png`
-- [ ] `User/images/ad-bg-pattern.png`
-- [ ] `User/images/ad-image-1.png`
-- [ ] `User/images/ad-image-2.png`
-- [ ] `User/images/ad-image-3.png`
-- [ ] `User/images/ad-image-4.png`
-- [ ] `User/images/amul-butter.jpg`
-- [ ] `User/images/amul-milk1.jpg`
-- [ ] `User/images/amul-milk2.png`
-- [ ] `User/images/amul-milk3.png`
-- [ ] `User/images/app-store.jpg`
-- [ ] `User/images/background-pattern.jpg`
-- [ ] `User/images/banana1.png`
-- [ ] `User/images/banana2.png`
-- [ ] `User/images/banana3.png`
-- [ ] `User/images/banner-image-1.jpg`
-- [ ] `User/images/banner-image-2.jpg`
-- [ ] `User/images/banner-image-3.png`
-- [ ] `User/images/bg-dot-pattern.png`
-- [ ] `User/images/bg-leaves-img-pattern.png`
-- [ ] `User/images/bg-leaves-pattern.png`
-- [ ] `User/images/bg-light.jpg`
-- [ ] `User/images/bg-pattern-2.png`
-- [ ] `User/images/chocolat/close.png`
-- [ ] `User/images/chocolat/fullscreen-black.png`
-- [ ] `User/images/chocolat/fullscreen.png`
-- [ ] `User/images/chocolat/left.png`
-- [ ] `User/images/chocolat/loader.gif`
-- [ ] `User/images/chocolat/right.png`
-- [ ] `User/images/dettol-soap.jpg`
-- [ ] `User/images/gift.svg`
-- [ ] `User/images/google-play.jpg`
-- [ ] `User/images/heinz-ketchup.png`
-- [ ] `User/images/heinz-ketchup1.png`
-- [ ] `User/images/heinz-ketchup2.png`
-- [ ] `User/images/heinz-ketchup3.png`
-- [ ] `User/images/icon-animal-products-drumsticks.png`
-- [ ] `User/images/icon-bread-baguette.png`
-- [ ] `User/images/icon-bread-herb-flour.png`
-- [ ] `User/images/icon-soft-drinks-bottle.png`
-- [ ] `User/images/icon-vegetables-broccoli.png`
-- [ ] `User/images/icon-wine-glass-bottle.png`
-- [ ] `User/images/kechp.png`
-- [ ] `User/images/kechp1.png`
-- [ ] `User/images/kechp3.png`
-- [ ] `User/images/lays-chips.jpg`
-- [ ] `User/images/lays-chips.png`
-- [ ] `User/images/logo.png`
-- [ ] `User/images/nestle-milk.png`
-- [ ] `User/images/phone.png`
-- [ ] `User/images/post-thumb-1.jpg`
-- [ ] `User/images/post-thumb-2.jpg`
-- [ ] `User/images/post-thumb-3.jpg`
-- [ ] `User/images/product-thumb-1.png`
-- [ ] `User/images/product-thumb-11.jpg`
-- [ ] `User/images/product-thumb-12.jpg`
-- [ ] `User/images/product-thumb-13.jpg`
-- [ ] `User/images/product-thumb-14.jpg`
-- [ ] `User/images/product-thumb-2.png`
-- [ ] `User/images/redbull-energy.png`
-- [ ] `User/images/reviewer-1.jpg`
-- [ ] `User/images/reviewer-2.jpg`
-- [ ] `User/images/reviewer-3.jpg`
-- [ ] `User/images/singel-product-item.jpg`
-- [ ] `User/images/slide-1.jpg`
-- [ ] `User/images/slide-2.jpg`
-- [ ] `User/images/slide-3.jpg`
-- [ ] `User/images/slide-4.jpg`
-- [ ] `User/images/thumb-avocado.png`
-- [ ] `User/images/thumb-bananas.png`
-- [ ] `User/images/thumb-biscuits.png`
-- [ ] `User/images/thumb-cucumber.png`
-- [ ] `User/images/thumb-herb.jpg`
-- [ ] `User/images/thumb-honey.jpg`
-- [ ] `User/images/thumb-junk.jpg`
-- [ ] `User/images/thumb-milk.png`
-- [ ] `User/images/thumb-orange-juice.png`
-- [ ] `User/images/thumb-raspberries.png`
-- [ ] `User/images/thumb-tomatoes.png`
-- [ ] `User/images/thumb-tomatoketchup.png`
-- [ ] `User/images/thumb-tuna.jpg`
+- [ ] `User/images/AashirvaadWholeWheatAtta.png` — inventory only
+- [ ] `User/images/AashirvaadWholeWheatAtta1.png` — inventory only
+- [ ] `User/images/AashirvaadWholeWheatAtta2.png` — inventory only
+- [ ] `User/images/AashirvaadWholeWheatAtta3.png` — inventory only
+- [ ] `User/images/BabyCarrots.png` — inventory only
+- [ ] `User/images/BabyCarrots1.png` — inventory only
+- [ ] `User/images/BabyCarrots2.png` — inventory only
+- [ ] `User/images/BabyCarrots3.png` — inventory only
+- [ ] `User/images/CherryTomatoes.png` — inventory only
+- [ ] `User/images/CherryTomatoes1.png` — inventory only
+- [ ] `User/images/CherryTomatoes2.png` — inventory only
+- [ ] `User/images/CherryTomatoes3.png` — inventory only
+- [ ] `User/images/CrunchyCookies.png` — inventory only
+- [ ] `User/images/CrunchyCookies1.png` — inventory only
+- [ ] `User/images/CrunchyCookiesd.png` — inventory only
+- [ ] `User/images/Fortune`SunflowerOil.jfif` — inventory only
+- [ ] `User/images/Fortune`SunflowerOil1.png` — inventory only
+- [ ] `User/images/Fortune`SunflowerOil2.png` — inventory only
+- [ ] `User/images/Fortune`SunflowerOil3.png` — inventory only
+- [ ] `User/images/FreshBroccoli.png` — inventory only
+- [ ] `User/images/FreshBroccoli1.png` — inventory only
+- [ ] `User/images/FreshBroccoli2.png` — inventory only
+- [ ] `User/images/FreshBroccoli3.png` — inventory only
+- [ ] `User/images/FreshCabbage.png` — inventory only
+- [ ] `User/images/FreshCabbage1.png` — inventory only
+- [ ] `User/images/FreshCabbage2.png` — inventory only
+- [ ] `User/images/FreshCabbage3.png` — inventory only
+- [ ] `User/images/KissanMixedfruitJam.png` — inventory only
+- [ ] `User/images/KissanMixedfruitJam1.png` — inventory only
+- [ ] `User/images/KissanMixedfruitJam2.png` — inventory only
+- [ ] `User/images/KissanMixedfruitJam3.png` — inventory only
+- [ ] `User/images/Maggi2MinuteNoodles.png` — inventory only
+- [ ] `User/images/NestleEverydayDairyWhitener.jpg` — inventory only
+- [ ] `User/images/NestleEverydayDairyWhitener1.jpg` — inventory only
+- [ ] `User/images/NestleEverydayDairyWhitener2.png` — inventory only
+- [ ] `User/images/NestleEverydayDairyWhitenerd.png` — inventory only
+- [ ] `User/images/Potatoes.png` — inventory only
+- [ ] `User/images/Potatoes1.png` — inventory only
+- [ ] `User/images/Potatoes2.png` — inventory only
+- [ ] `User/images/Potatoes3.png` — inventory only
+- [ ] `User/images/RedOnions.png` — inventory only
+- [ ] `User/images/RedOnions1.png` — inventory only
+- [ ] `User/images/RedOnions2.png` — inventory only
+- [ ] `User/images/RedOnions3.png` — inventory only
+- [ ] `User/images/TataSaltIodized.jfif` — inventory only
+- [ ] `User/images/about-banner.png` — inventory only
+- [ ] `User/images/ad-bg-pattern.png` — inventory only
+- [ ] `User/images/ad-image-1.png` — inventory only
+- [ ] `User/images/ad-image-2.png` — inventory only
+- [ ] `User/images/ad-image-3.png` — inventory only
+- [ ] `User/images/ad-image-4.png` — inventory only
+- [ ] `User/images/amul-butter.jpg` — inventory only
+- [ ] `User/images/amul-milk1.jpg` — inventory only
+- [ ] `User/images/amul-milk2.png` — inventory only
+- [ ] `User/images/amul-milk3.png` — inventory only
+- [ ] `User/images/app-store.jpg` — inventory only
+- [ ] `User/images/background-pattern.jpg` — inventory only
+- [ ] `User/images/banana1.png` — inventory only
+- [ ] `User/images/banana2.png` — inventory only
+- [ ] `User/images/banana3.png` — inventory only
+- [ ] `User/images/banner-image-1.jpg` — inventory only
+- [ ] `User/images/banner-image-2.jpg` — inventory only
+- [ ] `User/images/banner-image-3.png` — inventory only
+- [ ] `User/images/bg-dot-pattern.png` — inventory only
+- [ ] `User/images/bg-leaves-img-pattern.png` — inventory only
+- [ ] `User/images/bg-leaves-pattern.png` — inventory only
+- [ ] `User/images/bg-light.jpg` — inventory only
+- [ ] `User/images/bg-pattern-2.png` — inventory only
+- [ ] `User/images/chocolat/close.png` — inventory only
+- [ ] `User/images/chocolat/fullscreen-black.png` — inventory only
+- [ ] `User/images/chocolat/fullscreen.png` — inventory only
+- [ ] `User/images/chocolat/left.png` — inventory only
+- [ ] `User/images/chocolat/loader.gif` — inventory only
+- [ ] `User/images/chocolat/right.png` — inventory only
+- [ ] `User/images/dettol-soap.jpg` — inventory only
+- [ ] `User/images/gift.svg` — inventory only
+- [ ] `User/images/google-play.jpg` — inventory only
+- [ ] `User/images/heinz-ketchup.png` — inventory only
+- [ ] `User/images/heinz-ketchup1.png` — inventory only
+- [ ] `User/images/heinz-ketchup2.png` — inventory only
+- [ ] `User/images/heinz-ketchup3.png` — inventory only
+- [ ] `User/images/icon-animal-products-drumsticks.png` — inventory only
+- [ ] `User/images/icon-bread-baguette.png` — inventory only
+- [ ] `User/images/icon-bread-herb-flour.png` — inventory only
+- [ ] `User/images/icon-soft-drinks-bottle.png` — inventory only
+- [ ] `User/images/icon-vegetables-broccoli.png` — inventory only
+- [ ] `User/images/icon-wine-glass-bottle.png` — inventory only
+- [ ] `User/images/kechp.png` — inventory only
+- [ ] `User/images/kechp1.png` — inventory only
+- [ ] `User/images/kechp3.png` — inventory only
+- [ ] `User/images/lays-chips.jpg` — inventory only
+- [ ] `User/images/lays-chips.png` — inventory only
+- [ ] `User/images/logo.png` — inventory only
+- [ ] `User/images/nestle-milk.png` — inventory only
+- [ ] `User/images/phone.png` — inventory only
+- [ ] `User/images/post-thumb-1.jpg` — inventory only
+- [ ] `User/images/post-thumb-2.jpg` — inventory only
+- [ ] `User/images/post-thumb-3.jpg` — inventory only
+- [ ] `User/images/product-thumb-1.png` — inventory only
+- [ ] `User/images/product-thumb-11.jpg` — inventory only
+- [ ] `User/images/product-thumb-12.jpg` — inventory only
+- [ ] `User/images/product-thumb-13.jpg` — inventory only
+- [ ] `User/images/product-thumb-14.jpg` — inventory only
+- [ ] `User/images/product-thumb-2.png` — inventory only
+- [ ] `User/images/redbull-energy.png` — inventory only
+- [ ] `User/images/reviewer-1.jpg` — inventory only
+- [ ] `User/images/reviewer-2.jpg` — inventory only
+- [ ] `User/images/reviewer-3.jpg` — inventory only
+- [ ] `User/images/singel-product-item.jpg` — inventory only
+- [ ] `User/images/slide-1.jpg` — inventory only
+- [ ] `User/images/slide-2.jpg` — inventory only
+- [ ] `User/images/slide-3.jpg` — inventory only
+- [ ] `User/images/slide-4.jpg` — inventory only
+- [ ] `User/images/thumb-avocado.png` — inventory only
+- [ ] `User/images/thumb-bananas.png` — inventory only
+- [ ] `User/images/thumb-biscuits.png` — inventory only
+- [ ] `User/images/thumb-cucumber.png` — inventory only
+- [ ] `User/images/thumb-herb.jpg` — inventory only
+- [ ] `User/images/thumb-honey.jpg` — inventory only
+- [ ] `User/images/thumb-junk.jpg` — inventory only
+- [ ] `User/images/thumb-milk.png` — inventory only
+- [ ] `User/images/thumb-orange-juice.png` — inventory only
+- [ ] `User/images/thumb-raspberries.png` — inventory only
+- [ ] `User/images/thumb-tomatoes.png` — inventory only
+- [ ] `User/images/thumb-tomatoketchup.png` — inventory only
+- [ ] `User/images/thumb-tuna.jpg` — inventory only
 - [x] `User/index.aspx`
 - [x] `User/index.aspx.cs`
 - [x] `User/index.aspx.designer.cs`
@@ -230,138 +228,138 @@ Original source commit: 26857bbf6b6626fbdc98ba2918aa0056509ff2d9
 - [x] `Web.Debug.config`
 - [x] `Web.Release.config`
 - [x] `Web.config`
-- [ ] `css/ajax-loader.gif`
+- [ ] `css/ajax-loader.gif` — inventory only
 - [x] `css/normalize.css`
 - [x] `css/productdetails.css`
 - [x] `css/vendor.css`
-- [ ] `images/AashirvaadWholeWheatAtta.png`
-- [ ] `images/AashirvaadWholeWheatAtta1.png`
-- [ ] `images/AashirvaadWholeWheatAtta2.png`
-- [ ] `images/AashirvaadWholeWheatAtta3.png`
-- [ ] `images/BabyCarrots.png`
-- [ ] `images/BabyCarrots1.png`
-- [ ] `images/BabyCarrots2.png`
-- [ ] `images/BabyCarrots3.png`
-- [ ] `images/CherryTomatoes.png`
-- [ ] `images/CherryTomatoes1.png`
-- [ ] `images/CherryTomatoes2.png`
-- [ ] `images/CherryTomatoes3.png`
-- [ ] `images/CrunchyCookies.png`
-- [ ] `images/CrunchyCookies1.png`
-- [ ] `images/CrunchyCookiesd.png`
-- [ ] `images/Fortune`SunflowerOil.jfif`
-- [ ] `images/Fortune`SunflowerOil1.png`
-- [ ] `images/Fortune`SunflowerOil2.png`
-- [ ] `images/Fortune`SunflowerOil3.png`
-- [ ] `images/FreshBroccoli.png`
-- [ ] `images/FreshBroccoli1.png`
-- [ ] `images/FreshBroccoli2.png`
-- [ ] `images/FreshBroccoli3.png`
-- [ ] `images/FreshCabbage.png`
-- [ ] `images/FreshCabbage1.png`
-- [ ] `images/FreshCabbage2.png`
-- [ ] `images/FreshCabbage3.png`
-- [ ] `images/KissanMixedfruitJam.png`
-- [ ] `images/KissanMixedfruitJam1.png`
-- [ ] `images/KissanMixedfruitJam2.png`
-- [ ] `images/KissanMixedfruitJam3.png`
-- [ ] `images/Maggi2MinuteNoodles.png`
-- [ ] `images/NestleEverydayDairyWhitener.jpg`
-- [ ] `images/NestleEverydayDairyWhitener1.jpg`
-- [ ] `images/NestleEverydayDairyWhitener2.png`
-- [ ] `images/NestleEverydayDairyWhitenerd.png`
-- [ ] `images/Potatoes.png`
-- [ ] `images/Potatoes1.png`
-- [ ] `images/Potatoes2.png`
-- [ ] `images/Potatoes3.png`
-- [ ] `images/RedOnions.png`
-- [ ] `images/RedOnions1.png`
-- [ ] `images/RedOnions2.png`
-- [ ] `images/RedOnions3.png`
-- [ ] `images/TataSaltIodized.jfif`
-- [ ] `images/about-banner.png`
-- [ ] `images/ad-bg-pattern.png`
-- [ ] `images/ad-image-1.png`
-- [ ] `images/ad-image-2.png`
-- [ ] `images/ad-image-3.png`
-- [ ] `images/ad-image-4.png`
-- [ ] `images/amul-butter.jpg`
-- [ ] `images/amul-milk1.jpg`
-- [ ] `images/amul-milk2.png`
-- [ ] `images/amul-milk3.png`
-- [ ] `images/app-store.jpg`
-- [ ] `images/background-pattern.jpg`
-- [ ] `images/banana1.png`
-- [ ] `images/banana2.png`
-- [ ] `images/banana3.png`
-- [ ] `images/banner-image-1.jpg`
-- [ ] `images/banner-image-2.jpg`
-- [ ] `images/banner-image-3.png`
-- [ ] `images/bg-dot-pattern.png`
-- [ ] `images/bg-leaves-img-pattern.png`
-- [ ] `images/bg-leaves-pattern.png`
-- [ ] `images/bg-light.jpg`
-- [ ] `images/bg-pattern-2.png`
-- [ ] `images/chocolat/close.png`
-- [ ] `images/chocolat/fullscreen-black.png`
-- [ ] `images/chocolat/fullscreen.png`
-- [ ] `images/chocolat/left.png`
-- [ ] `images/chocolat/loader.gif`
-- [ ] `images/chocolat/right.png`
-- [ ] `images/dettol-soap.jpg`
-- [ ] `images/gift.svg`
-- [ ] `images/google-play.jpg`
-- [ ] `images/heinz-ketchup.png`
-- [ ] `images/heinz-ketchup1.png`
-- [ ] `images/heinz-ketchup2.png`
-- [ ] `images/heinz-ketchup3.png`
-- [ ] `images/icon-animal-products-drumsticks.png`
-- [ ] `images/icon-bread-baguette.png`
-- [ ] `images/icon-bread-herb-flour.png`
-- [ ] `images/icon-soft-drinks-bottle.png`
-- [ ] `images/icon-vegetables-broccoli.png`
-- [ ] `images/icon-wine-glass-bottle.png`
-- [ ] `images/kechp.png`
-- [ ] `images/kechp1.png`
-- [ ] `images/kechp3.png`
-- [ ] `images/lays-chips.jpg`
-- [ ] `images/lays-chips.png`
-- [ ] `images/login-bg.png`
-- [ ] `images/login-bg1.png`
-- [ ] `images/logo.png`
-- [ ] `images/nestle-milk.png`
-- [ ] `images/phone.png`
-- [ ] `images/post-thumb-1.jpg`
-- [ ] `images/post-thumb-2.jpg`
-- [ ] `images/post-thumb-3.jpg`
-- [ ] `images/product-thumb-1.png`
-- [ ] `images/product-thumb-11.jpg`
-- [ ] `images/product-thumb-12.jpg`
-- [ ] `images/product-thumb-13.jpg`
-- [ ] `images/product-thumb-14.jpg`
-- [ ] `images/product-thumb-2.png`
-- [ ] `images/redbull-energy.png`
-- [ ] `images/reviewer-1.jpg`
-- [ ] `images/reviewer-2.jpg`
-- [ ] `images/reviewer-3.jpg`
-- [ ] `images/singel-product-item.jpg`
-- [ ] `images/slide-1.jpg`
-- [ ] `images/slide-2.jpg`
-- [ ] `images/slide-3.jpg`
-- [ ] `images/slide-4.jpg`
-- [ ] `images/thumb-avocado.png`
-- [ ] `images/thumb-bananas.png`
-- [ ] `images/thumb-biscuits.png`
-- [ ] `images/thumb-cucumber.png`
-- [ ] `images/thumb-herb.jpg`
-- [ ] `images/thumb-honey.jpg`
-- [ ] `images/thumb-junk.jpg`
-- [ ] `images/thumb-milk.png`
-- [ ] `images/thumb-orange-juice.png`
-- [ ] `images/thumb-raspberries.png`
-- [ ] `images/thumb-tomatoes.png`
-- [ ] `images/thumb-tomatoketchup.png`
-- [ ] `images/thumb-tuna.jpg`
+- [ ] `images/AashirvaadWholeWheatAtta.png` — inventory only
+- [ ] `images/AashirvaadWholeWheatAtta1.png` — inventory only
+- [ ] `images/AashirvaadWholeWheatAtta2.png` — inventory only
+- [ ] `images/AashirvaadWholeWheatAtta3.png` — inventory only
+- [ ] `images/BabyCarrots.png` — inventory only
+- [ ] `images/BabyCarrots1.png` — inventory only
+- [ ] `images/BabyCarrots2.png` — inventory only
+- [ ] `images/BabyCarrots3.png` — inventory only
+- [ ] `images/CherryTomatoes.png` — inventory only
+- [ ] `images/CherryTomatoes1.png` — inventory only
+- [ ] `images/CherryTomatoes2.png` — inventory only
+- [ ] `images/CherryTomatoes3.png` — inventory only
+- [ ] `images/CrunchyCookies.png` — inventory only
+- [ ] `images/CrunchyCookies1.png` — inventory only
+- [ ] `images/CrunchyCookiesd.png` — inventory only
+- [ ] `images/Fortune`SunflowerOil.jfif` — inventory only
+- [ ] `images/Fortune`SunflowerOil1.png` — inventory only
+- [ ] `images/Fortune`SunflowerOil2.png` — inventory only
+- [ ] `images/Fortune`SunflowerOil3.png` — inventory only
+- [ ] `images/FreshBroccoli.png` — inventory only
+- [ ] `images/FreshBroccoli1.png` — inventory only
+- [ ] `images/FreshBroccoli2.png` — inventory only
+- [ ] `images/FreshBroccoli3.png` — inventory only
+- [ ] `images/FreshCabbage.png` — inventory only
+- [ ] `images/FreshCabbage1.png` — inventory only
+- [ ] `images/FreshCabbage2.png` — inventory only
+- [ ] `images/FreshCabbage3.png` — inventory only
+- [ ] `images/KissanMixedfruitJam.png` — inventory only
+- [ ] `images/KissanMixedfruitJam1.png` — inventory only
+- [ ] `images/KissanMixedfruitJam2.png` — inventory only
+- [ ] `images/KissanMixedfruitJam3.png` — inventory only
+- [ ] `images/Maggi2MinuteNoodles.png` — inventory only
+- [ ] `images/NestleEverydayDairyWhitener.jpg` — inventory only
+- [ ] `images/NestleEverydayDairyWhitener1.jpg` — inventory only
+- [ ] `images/NestleEverydayDairyWhitener2.png` — inventory only
+- [ ] `images/NestleEverydayDairyWhitenerd.png` — inventory only
+- [ ] `images/Potatoes.png` — inventory only
+- [ ] `images/Potatoes1.png` — inventory only
+- [ ] `images/Potatoes2.png` — inventory only
+- [ ] `images/Potatoes3.png` — inventory only
+- [ ] `images/RedOnions.png` — inventory only
+- [ ] `images/RedOnions1.png` — inventory only
+- [ ] `images/RedOnions2.png` — inventory only
+- [ ] `images/RedOnions3.png` — inventory only
+- [ ] `images/TataSaltIodized.jfif` — inventory only
+- [ ] `images/about-banner.png` — inventory only
+- [ ] `images/ad-bg-pattern.png` — inventory only
+- [ ] `images/ad-image-1.png` — inventory only
+- [ ] `images/ad-image-2.png` — inventory only
+- [ ] `images/ad-image-3.png` — inventory only
+- [ ] `images/ad-image-4.png` — inventory only
+- [ ] `images/amul-butter.jpg` — inventory only
+- [ ] `images/amul-milk1.jpg` — inventory only
+- [ ] `images/amul-milk2.png` — inventory only
+- [ ] `images/amul-milk3.png` — inventory only
+- [ ] `images/app-store.jpg` — inventory only
+- [ ] `images/background-pattern.jpg` — inventory only
+- [ ] `images/banana1.png` — inventory only
+- [ ] `images/banana2.png` — inventory only
+- [ ] `images/banana3.png` — inventory only
+- [ ] `images/banner-image-1.jpg` — inventory only
+- [ ] `images/banner-image-2.jpg` — inventory only
+- [ ] `images/banner-image-3.png` — inventory only
+- [ ] `images/bg-dot-pattern.png` — inventory only
+- [ ] `images/bg-leaves-img-pattern.png` — inventory only
+- [ ] `images/bg-leaves-pattern.png` — inventory only
+- [ ] `images/bg-light.jpg` — inventory only
+- [ ] `images/bg-pattern-2.png` — inventory only
+- [ ] `images/chocolat/close.png` — inventory only
+- [ ] `images/chocolat/fullscreen-black.png` — inventory only
+- [ ] `images/chocolat/fullscreen.png` — inventory only
+- [ ] `images/chocolat/left.png` — inventory only
+- [ ] `images/chocolat/loader.gif` — inventory only
+- [ ] `images/chocolat/right.png` — inventory only
+- [ ] `images/dettol-soap.jpg` — inventory only
+- [ ] `images/gift.svg` — inventory only
+- [ ] `images/google-play.jpg` — inventory only
+- [ ] `images/heinz-ketchup.png` — inventory only
+- [ ] `images/heinz-ketchup1.png` — inventory only
+- [ ] `images/heinz-ketchup2.png` — inventory only
+- [ ] `images/heinz-ketchup3.png` — inventory only
+- [ ] `images/icon-animal-products-drumsticks.png` — inventory only
+- [ ] `images/icon-bread-baguette.png` — inventory only
+- [ ] `images/icon-bread-herb-flour.png` — inventory only
+- [ ] `images/icon-soft-drinks-bottle.png` — inventory only
+- [ ] `images/icon-vegetables-broccoli.png` — inventory only
+- [ ] `images/icon-wine-glass-bottle.png` — inventory only
+- [ ] `images/kechp.png` — inventory only
+- [ ] `images/kechp1.png` — inventory only
+- [ ] `images/kechp3.png` — inventory only
+- [ ] `images/lays-chips.jpg` — inventory only
+- [ ] `images/lays-chips.png` — inventory only
+- [ ] `images/login-bg.png` — inventory only
+- [ ] `images/login-bg1.png` — inventory only
+- [ ] `images/logo.png` — inventory only
+- [ ] `images/nestle-milk.png` — inventory only
+- [ ] `images/phone.png` — inventory only
+- [ ] `images/post-thumb-1.jpg` — inventory only
+- [ ] `images/post-thumb-2.jpg` — inventory only
+- [ ] `images/post-thumb-3.jpg` — inventory only
+- [ ] `images/product-thumb-1.png` — inventory only
+- [ ] `images/product-thumb-11.jpg` — inventory only
+- [ ] `images/product-thumb-12.jpg` — inventory only
+- [ ] `images/product-thumb-13.jpg` — inventory only
+- [ ] `images/product-thumb-14.jpg` — inventory only
+- [ ] `images/product-thumb-2.png` — inventory only
+- [ ] `images/redbull-energy.png` — inventory only
+- [ ] `images/reviewer-1.jpg` — inventory only
+- [ ] `images/reviewer-2.jpg` — inventory only
+- [ ] `images/reviewer-3.jpg` — inventory only
+- [ ] `images/singel-product-item.jpg` — inventory only
+- [ ] `images/slide-1.jpg` — inventory only
+- [ ] `images/slide-2.jpg` — inventory only
+- [ ] `images/slide-3.jpg` — inventory only
+- [ ] `images/slide-4.jpg` — inventory only
+- [ ] `images/thumb-avocado.png` — inventory only
+- [ ] `images/thumb-bananas.png` — inventory only
+- [ ] `images/thumb-biscuits.png` — inventory only
+- [ ] `images/thumb-cucumber.png` — inventory only
+- [ ] `images/thumb-herb.jpg` — inventory only
+- [ ] `images/thumb-honey.jpg` — inventory only
+- [ ] `images/thumb-junk.jpg` — inventory only
+- [ ] `images/thumb-milk.png` — inventory only
+- [ ] `images/thumb-orange-juice.png` — inventory only
+- [ ] `images/thumb-raspberries.png` — inventory only
+- [ ] `images/thumb-tomatoes.png` — inventory only
+- [ ] `images/thumb-tomatoketchup.png` — inventory only
+- [ ] `images/thumb-tuna.jpg` — inventory only
 - [x] `js/jquery-1.11.0.min.js`
 - [x] `js/modernizr.js`
 - [x] `js/plugins.js`
